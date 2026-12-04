@@ -30,6 +30,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define GEN6_TAP_TERM_MS 250
 #define GEN6_TAP_THRESHOLD 90
 
+#undef WS2812_DI_PIN
+#define WS2812_DI_PIN GP25
+
 #define VIAL_KEYBOARD_UID {0xA4, 0x47, 0xBF, 0x83, 0x4A, 0x18, 0x36, 0x85}
 
 #define ___ KC_NO
@@ -70,7 +73,6 @@ for more options.
 // RGB Matrix Animation modes. Explicitly enabled
 // For full list of effects, see:
 // https://docs.qmk.fm/#/feature_rgb_matrix?id=rgb-matrix-effect
-
 #    define ENABLE_RGB_MATRIX_ALPHAS_MODS
 #    define ENABLE_RGB_MATRIX_SOLID_COLOR
 #    define ENABLE_RGB_MATRIX_SOLID_REACTIVE_MULTIWIDE
